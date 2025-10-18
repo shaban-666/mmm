@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامج إدارة بيانات المشاريع - شركة الزاهي</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- مكتبات خارجية لتصدير البيانات -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.0/FileSaver.min.js"></script>
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>برنامج إدارة بيانات المشاريع - شركة الزاهي</h1>
+
+        <div class="control-panel">
+            <div class="search-frame">
+                <button id="showAllBtn" class="btn btn-secondary">🔄 عرض الكل</button>
+                <button id="searchBtn" class="btn btn-secondary">🔍 بحث بالرقم</button>
+                <input type="text" id="searchInput" placeholder="أدخل رقم السجل...">
+            </div>
+            <div class="buttons-frame">
+                <button id="addBtn" class="btn btn-success">➕ إضافة</button>
+                <button id="editBtn" class="btn btn-primary">✏️ تعديل</button>
+                <button id="deleteBtn" class="btn btn-danger">🗑️ حذف</button>
+                <span class="separator"></span>
+                <button id="saveCsvBtn" class="btn btn-warning">💾 حفظ CSV</button>
+                <button id="exportExcelBtn" class="btn btn-info">📄 تصدير Excel</button>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table id="dataTable">
+                <thead>
+                    <!-- سيتم تعبئة رؤوس الأعمدة بواسطة JavaScript -->
+                </thead>
+                <tbody>
+                    <!-- سيتم تعبئة صفوف البيانات بواسطة JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="status-bar" id="statusBar">
+            جاري تحميل البيانات...
+        </div>
+    </div>
+
+    <!-- النافذة المنبثقة (Modal) للإضافة والتعديل -->
+    <div id="addEditModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close-btn">&times;</span>
+                <h2 id="modalTitle"></h2>
+            </div>
+            <div class="modal-body">
+                <form id="recordForm">
+                    <!-- سيتم إنشاء حقول الإدخال هنا بواسطة JavaScript -->
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button id="saveChangesBtn" class="btn btn-success">✔ حفظ</button>
+                <button id="cancelBtn" class="btn btn-secondary">❌ إلغاء</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
